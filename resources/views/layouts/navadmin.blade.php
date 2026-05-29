@@ -10,6 +10,9 @@
         <a class="nav-link active" aria-current="page" href="/dashboard">Dashboard</a>
         <a class="nav-link" href="/users">Users</a>
         <a class="nav-link" href="{{ route('products.index') }}">Product</a>
+        <a class="nav-link" href=/customers>Customer</a>
+
+
         </div>
       </div>
    </div>
